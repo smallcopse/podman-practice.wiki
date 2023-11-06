@@ -28,3 +28,20 @@ Welcome to the podman-practice wiki!
   - CMD は `/bin/bash` に設定されます。
   - `ps` およびプロセス関連のコマンド (`procps-ng` パッケージ) は含まれません。
   - 通常の終了シグナルを無視しません (`SIGTERM` および `SIGKILL`)。
+
+### ubi8-micro
+
+- [UBI マイクロイメージの概要](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/8/html/building_running_and_managing_containers/con_understanding-the-ubi-micro-images_assembly_types-of-container-images)
+- [image](https://catalog.redhat.com/software/containers/ubi8-micro/601a84aadd19c7786c47c8ea?architecture=amd64&image=651ed37df3dac4b95d9f0d21)
+
+`ubi-micro` は、取得可能な最小の UBI イメージで、パッケージマネージャーと、  
+通常はコンテナーイメージに含まれるすべての依存関係を除外することで得られます。  
+これにより、他のアプリケーションに UBI Standard、Minimal、または Init を使用する場合でも、  
+`ubi-micro` イメージをベースとするコンテナーイメージに対する攻撃対象領域を最小限に抑えられるので、  
+minimal アプリケーションに適しています。  
+Linux ディストリビューションパッケージのないコンテナーイメージは Distroless コンテナーイメージと呼ばれます。
+
+## Application images
+
+- Apache httpd 2.4
+  - [ubi8/httpd-24](https://catalog.redhat.com/software/containers/ubi8/httpd-24/6065b844aee24f523c207943?architecture=amd64&image=65365f7ba4d8daab7643a51b)
