@@ -45,3 +45,7 @@ Linux ディストリビューションパッケージのないコンテナー�
 
 - Apache httpd 2.4
   - [ubi8/httpd-24](https://catalog.redhat.com/software/containers/ubi8/httpd-24/6065b844aee24f523c207943?architecture=amd64&image=65365f7ba4d8daab7643a51b)
+- Apache 2.4 with PHP 7.4
+  - [ubi8/php-74](https://catalog.redhat.com/software/containers/ubi8/php-74/5f521244e05bbcd88f128b63?architecture=amd64&image=653666f51528ddff44b3a551)
+- Apache 2.4 with PHP 8.0
+  - [rhel8/php-80](https://catalog.redhat.com/software/containers/rhel8/php-80/61f79ff5ba9e057a1e43ca68?architecture=amd64&image=6536677aedcb1233b59bea7b&container-tabs=overview)
