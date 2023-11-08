@@ -11,6 +11,10 @@ Welcome to the podman-practice wiki!
 - [UBI minimal イメージの概要](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/8/html/building_running_and_managing_containers/con_understanding-the-ubi-minimal-images_assembly_types-of-container-images)
 - [image](https://catalog.redhat.com/software/containers/ubi8/ubi-minimal/5c359a62bed8bd75a2c3fba8?architecture=amd64&image=652fd555eab15fcc8f3cfe0d)
 
+`ubi-minimal` という名前の UBI minimal イメージは、  
+縮小された事前にインストールされたコンテンツセットおよびパッケージマネージャー (`microdnf`) を提供します。  
+これにより、イメージに含まれる依存関係を縮小しながら、`Containerfile` を使用できます。
+
 ### ubi8-init
 
 - [UBI init イメージの概要](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/8/html/building_running_and_managing_containers/con_understanding-the-ubi-init-images_assembly_types-of-container-images)
