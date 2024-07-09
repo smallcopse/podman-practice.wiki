@@ -14,3 +14,5 @@
 # Info
 
 - https://sorae.info/rocket-launch
+- https://www.youtube.com/watch?v=Owji-ukVt9M
+
