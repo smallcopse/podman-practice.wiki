@@ -9,6 +9,7 @@
 
 - https://www.rocket.jaxa.jp/rocket/h3/
 - https://www.youtube.com/watch?v=phUbQkdznw0
+- https://www.youtube.com/watch?v=jNIkhZxE9vM
 
 # Info
 
